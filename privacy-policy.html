@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>一键去背景扩展 - 隐私政策</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+            border: 1px solid #e9ecef;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 4px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+        }
+        .last-updated {
+            color: #6c757d;
+            font-style: italic;
+            background: #e3f2fd;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+            text-align: center;
+            border: 1px solid #bbdefb;
+        }
+        ul {
+            padding-left: 30px;
+        }
+        li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+            color: #2980b9;
+        }
+        .contact-info {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid #3498db;
+            margin: 30px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        .section {
+            margin-bottom: 35px;
+        }
+        strong {
+            color: #2c3e50;
+        }
+        .remove-bg-info {
+            background: #e8f5e8;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #28a745;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>一键去背景扩展 - 隐私政策</h1>
+        <p class="last-updated">最后更新：2025年9月25日</p>
+
+        <div class="section">
+            <h2>1. 概述</h2>
+            <p>本隐私政策说明了"一键去背景扩展"（以下简称"本扩展"）如何收集、使用和保护您的信息。我们承诺保护您的隐私，并仅在必要时收集最少的信息来提供我们的服务。</p>
+            
+            <div class="highlight">
+                <p><strong>重要提示：</strong>本扩展不会收集、存储或共享您的任何个人身份信息。我们仅在您主动选择"去除背景"功能时处理您选定的图片。</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>2. 信息收集</h2>
+            <p>本扩展收集的信息类型：</p>
+            <ul>
+                <li><strong>图片数据</strong>：当您右键点击图片并选择"去除背景"时，我们会将图片通过HTTPS加密传输发送到remove.bg API进行处理</li>
+                <li><strong>浏览器语言设置</strong>：用于提供本地化的用户界面，不涉及个人身份信息</li>
+            </ul>
+            <p><strong>我们不收集：</strong>姓名、地址、邮箱、电话号码、IP地址、浏览历史、个人偏好设置等任何个人身份信息。</p>
+        </div>
+
+        <div class="section">
+            <h2>3. 第三方服务 - remove.bg</h2>
+            <div class="remove-bg-info">
+                <p><strong>关于remove.bg的数据处理：</strong></p>
+                <p>根据 <a href="https://www.remove.bg/privacy" target="_blank">remove.bg的隐私政策</a>，当您使用本扩展时：</p>
+                <ul>
+                    <li>您选择的图片将被安全上传到remove.bg的服务器</li>
+                    <li>图片会按照预期进行处理（去除背景）</li>
+                    <li>处理完成后，结果会提供给您下载</li>
+                    <li>图片会在处理后不久被删除</li>
+                    <li>remove.bg不会发布您的文件，也不会与任何意外的人分享</li>
+                </ul>
+            </div>
+            <p>remove.bg是Canva Austria GmbH的品牌，其数据处理遵循欧盟数据保护法规。您的图片数据在处理完成后会立即删除，不会长期保留。</p>
+        </div>
+
+        <div class="section">
+            <h2>4. 数据存储与保留</h2>
+            <ul>
+                <li><strong>本地存储</strong>：本扩展不会在您的设备上永久存储任何图片数据</li>
+                <li><strong>临时缓存</strong>：处理后的图片仅临时存储在浏览器的sessionStorage中，用于预览和下载，浏览器会话结束后自动清除</li>
+                <li><strong>云端处理</strong>：发送到remove.bg的图片根据其政策会立即删除，不会长期保留</li>
+                <li><strong>服务器日志</strong>：remove.bg的服务器日志最多保存3个月，用于技术分析和安全目的</li>
+                <li><strong>无个人数据</strong>：我们不收集或存储任何个人身份信息</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>5. 数据安全</h2>
+            <p>我们采取以下措施保护您的数据：</p>
+            <ul>
+                <li>使用HTTPS/TLS加密传输所有数据</li>
+                <li>不存储敏感信息或图片数据</li>
+                <li>遵循Chrome扩展程序的安全最佳实践</li>
+                <li>仅在用户明确授权时处理图片</li>
+                <li>定期更新安全措施</li>
+                <li>remove.bg采用适当的安全措施保护您的数据</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>6. 您的权利</h2>
+            <p>根据数据保护法规，您拥有以下权利：</p>
+            <ul>
+                <li>选择是否使用本扩展程序的功能</li>
+                <li>随时取消正在进行的处理操作</li>
+                <li>删除浏览器中的临时缓存数据</li>
+                <li>卸载扩展程序以停止所有数据处理</li>
+                <li>联系我们了解数据处理详情</li>
+                <li>访问、更正或删除您的数据（如适用）</li>
+                <li>限制或反对数据处理</li>
+                <li>数据可携带权</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>7. 数据共享</h2>
+            <p>我们不会向任何第三方出售、交易或转让您的信息，除非：</p>
+            <ul>
+                <li>将图片发送给remove.bg API进行必要的背景移除处理</li>
+                <li>法律要求或允许的情况下</li>
+                <li>保护我们的合法权益或您的重要利益</li>
+            </ul>
+            <p>remove.bg可能会与以下方共享数据：</p>
+            <ul>
+                <li>其集团公司、服务提供商和合作伙伴</li>
+                <li>执法机构、监管机构或政府机构（如法律要求）</li>
+                <li>业务收购方（在合并或收购时）</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>8. 儿童隐私</h2>
+            <p>本扩展不针对13岁以下的儿童。我们不会故意收集13岁以下儿童的个人信息。如果您是父母或监护人，发现您的孩子向我们提供了个人信息，请联系我们。</p>
+        </div>
+
+        <div class="section">
+            <h2>9. 国际数据传输</h2>
+            <p>您的数据可能会被传输到欧洲和其他国家进行处理。remove.bg已采取适当的安全措施，包括：</p>
+            <ul>
+                <li>将数据传输到欧盟委员会确定提供充分保护的国家</li>
+                <li>与关联公司和服务提供商实施标准合同条款</li>
+                <li>确保数据按照本隐私政策和适用数据保护法律得到保护</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>10. 联系我们</h2>
+            <div class="contact-info">
+                <p>如果您对本隐私政策有任何疑问、建议或投诉，请通过以下方式联系我们：</p>
+                <p><strong>邮箱：</strong><a href="mailto:mindersadersao@gmail.com">mindersadersao@gmail.com</a></p>
+                <p>我们会在收到您的邮件后尽快回复。</p>
+                <p><strong>remove.bg联系方式：</strong></p>
+                <p>邮箱：<a href="mailto:privacy@remove.bg">privacy@remove.bg</a></p>
+                <p>地址：Canva Austria GmbH, Ungargasse 37/BT1/3.3, 1030 Vienna, Austria</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>11. 政策变更</h2>
+            <p>我们可能会不时更新本隐私政策。任何重大变更都会通过扩展程序更新通知您。建议您定期查看本页面以了解最新信息。继续使用本扩展即表示您接受更新后的隐私政策。</p>
+        </div>
+
+        <div class="section">
+            <h2>12. 法律声明</h2>
+            <p>通过使用本扩展程序，您表示已阅读并理解本隐私政策的内容。本隐私政策受相关法律法规约束，如有争议，以最新版本为准。</p>
+            <p>本扩展遵循Chrome Web Store的开发者政策，并符合相关数据保护法规要求。</p>
+        </div>
+    </div>
+</body>
+</html>
